@@ -1,0 +1,22 @@
+# Данные пользователя — НИКОГДА не коммитить (сессия = доступ к аккаунту, json содержит api_hash)
+AutoForwardBot.json
+*.session
+*.session-journal
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
