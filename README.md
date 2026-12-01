@@ -353,12 +353,6 @@ AutoForwardBot/
 ├── requirements.txt      # зависимости (telethon, rich)
 ├── README.md             # эта документация
 ├── .gitignore            # исключает сессию и настройки из git
-├── AutoForwardBot.json   # создаётся при запуске (не коммитить!)
-└── AutoForwardBot.session# создаётся при входе (не коммитить!)
+├── AutoForwardBot.json   # создаётся при запуске 
+└── AutoForwardBot.session# создаётся при входе 
 ```
-
----
-
-## Лицензия
-
-Выберите и добавьте файл `LICENSE` (например, MIT) перед публикацией, чтобы другие знали, на каких условиях можно использовать ваш код.
